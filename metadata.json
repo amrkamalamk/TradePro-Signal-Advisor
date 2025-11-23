@@ -1,0 +1,5 @@
+{
+  "name": "Tr@dePro Signal Advisor",
+  "description": "Real-time EGX stock analysis tool using Gemini Google Search Grounding to generate trading signals for manual execution.",
+  "requestFramePermissions": []
+}
